@@ -8,9 +8,9 @@
 ---
 
 ### About Me
-I am a passionate **Frontend Developer** specializing in building clean, responsive, and high-performance web applications. I thrive at the intersection of **design and logic**, ensuring that every line of code I write contributes to a seamless user experience.
+I am a **Frontend Developer** trying to build web interfaces that meet your expectations. Ensuring that every line of code I write contributes to a seamless user experience.
 
-- I’m currently working on **Personal Portfolio Projects**
+- I’m currently working on **React Projects**
 - I’m currently learning **Advanced React Patterns & Tailwind CSS**
 - Ask me about **HTML, CSS, JS, and UI Design**
 - Reach me at: **[farazali12101@gmail.com]**
